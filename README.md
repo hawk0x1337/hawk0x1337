@@ -1,41 +1,43 @@
 # hawk0x1337
 
-![Focus: Threat Hunting](https://img.shields.io/badge/focus-threat%20hunting-0A66C2.svg)
-![Domain: Detection & Security Architecture](https://img.shields.io/badge/domain-security%20engineering-1F6FEB.svg)
-![Primary Language: Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)
+**Threat Researcher · Threat Hunting · Detection Engineering · DFIR**
 
-Security engineering and autonomous threat hunting systems at **Humo Security**.  
-Focused on evidence-driven investigation architectures, untrusted-telemetry security boundaries, and deterministic analytical pipelines.
+![Threat Research](https://img.shields.io/badge/role-Threat%20Researcher-0A66C2.svg)
+![Threat Hunting](https://img.shields.io/badge/focus-Threat%20Hunting-1F6FEB.svg)
+![Detection Engineering](https://img.shields.io/badge/focus-Detection%20Engineering-2EA043.svg)
+![DFIR](https://img.shields.io/badge/focus-DFIR-6E7681.svg)
+
+Security research and threat hunting engineering at **Humo Security**.  
+Building evidence-driven investigation pipelines, adversary-resilient telemetry architectures, and deterministic detection systems.
+
+---
+
+### Core Disciplines
+
+- **Threat Research** — Studying adversary tradecraft, Windows telemetry artifacts, evasion paths, and counter-hypothesis reasoning against competing benign explanations.
+- **Threat Hunting** — Hypothesis-driven and automated hunting over normalized telemetry, behavioral baselines, temporal event sequences, and local evidence graphs.
+- **Detection Engineering** — Deterministic, evidence-grounded detection rules (`Evidence v1` / OCSF 1.10.0), false-positive discipline, and adversarial validation.
+- **DFIR (Digital Forensics & Incident Response)** — Forensically sound evidence preservation, content-addressed evidence IDs, clock-skew timeline reconstruction, and immutable auditability.
 
 ---
 
 ### Featured Project
 
-| Repository | Description | Focus |
+| Repository | Overview | Key Capabilities |
 |---|---|---|
-| [**HumoHunt**](https://github.com/hawk0x1337/HumoHunt) | Autonomous, evidence-driven threat hunting engine (`Phase 17.4` pre-release) | OCSF 1.10.0 normalization, privacy enforcement, SQLite evidence graph, Hunt Plan v1, and Counter-Hypothesis v1 |
-
----
-
-### Core Engineering Areas
-
-- **Autonomous Threat Hunting & Investigation** — Evidence-grounded hypothesis generation, budget-bounded `Hunt Plan v1` validation, read-only `Query v1` execution, and symmetric `Counter-Hypothesis v1` comparison.
-- **Telemetry Normalization & Privacy Engineering** — Schema-validated **OCSF 1.10.0** pipelines for Windows Security and Sysmon logs, per-host clock-skew resolution, full-payload quarantine hashing, and `STANDARD` / `STRICT` redaction policies.
-- **Security Architecture & Threat Modeling** — Fail-closed configuration, untrusted-data boundaries, CWE-117 log-forging protection, adversarial regression suites, and digest-pinned supply-chain controls.
-- **Analytical & Storage Subsystems** — Deterministic rule detection, bounded behavioral analytics, reviewed historical entity context, temporal sequence correlation, and local SQLite evidence graphs.
+| [**HumoHunt**](https://github.com/hawk0x1337/HumoHunt) | Autonomous, evidence-driven threat hunting engine (`Phase 17.4` pre-release) | OCSF 1.10.0 Windows normalization, `STANDARD`/`STRICT` privacy redaction, durable SQLite spool & evidence graph, `Query v1`, `Hunt Plan v1`, and `Counter-Hypothesis v1` |
 
 ---
 
 ### Technical Stack
 
-- **Languages & Runtime:** Python 3.12 (`uv`, Pydantic v2, FastAPI)
-- **Data & Storage:** OCSF 1.10.0, SQLite, ClickHouse, Neo4j, PostgreSQL
-- **Observability & Quality:** OpenTelemetry, `pytest`, `hypothesis`, `mypy --strict`, `ruff`, CycloneDX SBOM, `pip-audit`
-- **Infrastructure:** Docker, Docker Compose, GitHub Actions
+- **Engineering:** Python 3.12 (`uv`, Pydantic v2, FastAPI), `mypy --strict`, `ruff`, `pytest`, `hypothesis`
+- **Telemetry & Data:** OCSF 1.10.0, Windows Security & Sysmon, SQLite, ClickHouse, Neo4j, PostgreSQL
+- **Observability & Supply Chain:** OpenTelemetry, Docker Compose, GitHub Actions, CycloneDX SBOM, `pip-audit`
 
 ---
 
-### Key Links
+### Documentation & Architecture
 
-- **HumoHunt Repository:** https://github.com/hawk0x1337/HumoHunt
-- **Architecture & Threat Model:** [SPEC.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SPEC.md) · [threat-model.md](https://github.com/hawk0x1337/HumoHunt/blob/main/docs/threat-model.md) · [SECURITY.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SECURITY.md) · [ROADMAP.md](https://github.com/hawk0x1337/HumoHunt/blob/main/ROADMAP.md)
+- **Repository:** https://github.com/hawk0x1337/HumoHunt
+- **References:** [SPEC.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SPEC.md) · [Threat Model](https://github.com/hawk0x1337/HumoHunt/blob/main/docs/threat-model.md) · [SECURITY.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SECURITY.md) · [ROADMAP.md](https://github.com/hawk0x1337/HumoHunt/blob/main/ROADMAP.md)
