@@ -2,42 +2,45 @@
 
 **Threat Researcher · Threat Hunting · Detection Engineering · DFIR**
 
-![Threat Research](https://img.shields.io/badge/role-Threat%20Researcher-0A66C2.svg)
-![Threat Hunting](https://img.shields.io/badge/focus-Threat%20Hunting-1F6FEB.svg)
-![Detection Engineering](https://img.shields.io/badge/focus-Detection%20Engineering-2EA043.svg)
-![DFIR](https://img.shields.io/badge/focus-DFIR-6E7681.svg)
+![Threat Researcher](https://img.shields.io/badge/Threat_Researcher-0A66C2?style=flat-square)
+![Threat Hunting](https://img.shields.io/badge/Threat_Hunting-1F6FEB?style=flat-square)
+![Detection Engineering](https://img.shields.io/badge/Detection_Engineering-2EA043?style=flat-square)
+![DFIR](https://img.shields.io/badge/DFIR-6E7681?style=flat-square)
 
-Security research and threat hunting engineering at **Humo Security**.  
-Building evidence-driven investigation pipelines, adversary-resilient telemetry architectures, and deterministic detection systems.
+Security research and autonomous threat hunting architecture at **Humo Security**.  
+Focused on evidence-grounded investigations, adversary-resilient telemetry pipelines, and deterministic detection engineering.
 
 ---
 
 ### Core Disciplines
 
-- **Threat Research** — Studying adversary tradecraft, Windows telemetry artifacts, evasion paths, and counter-hypothesis reasoning against competing benign explanations.
-- **Threat Hunting** — Hypothesis-driven and automated hunting over normalized telemetry, behavioral baselines, temporal event sequences, and local evidence graphs.
-- **Detection Engineering** — Deterministic, evidence-grounded detection rules (`Evidence v1` / OCSF 1.10.0), false-positive discipline, and adversarial validation.
-- **DFIR (Digital Forensics & Incident Response)** — Forensically sound evidence preservation, content-addressed evidence IDs, clock-skew timeline reconstruction, and immutable auditability.
+| Discipline | Focus |
+|---|---|
+| **Threat Research** | Adversary tradecraft analysis, telemetry evasion vectors, and structured counter-hypothesis evaluation against competing benign explanations. |
+| **Threat Hunting** | Evidence-driven hypothesis generation, behavioral anomaly scoring, temporal event correlation, and graph-backed pivoting. |
+| **Detection Engineering** | Deterministic, schema-validated detections (`Evidence v1` / OCSF 1.10.0), false-positive discipline, and adversarial validation. |
+| **DFIR** | Forensically sound evidence preservation, content-addressed evidence provenance, clock-skew timeline reconstruction, and immutable auditability. |
 
 ---
 
 ### Featured Project
 
-| Repository | Overview | Key Capabilities |
+| Repository | Overview | Architecture Highlights |
 |---|---|---|
-| [**HumoHunt**](https://github.com/hawk0x1337/HumoHunt) | Autonomous, evidence-driven threat hunting engine (`Phase 17.4` pre-release) | OCSF 1.10.0 Windows normalization, `STANDARD`/`STRICT` privacy redaction, durable SQLite spool & evidence graph, `Query v1`, `Hunt Plan v1`, and `Counter-Hypothesis v1` |
+| [**HumoHunt**](https://github.com/hawk0x1337/HumoHunt) | Autonomous, evidence-driven threat hunting engine (`Phase 17.4` pre-release) | OCSF 1.10.0 Windows normalization, `STANDARD`/`STRICT` privacy enforcement, durable SQLite spool & evidence graph, `Query v1`, `Hunt Plan v1`, and `Counter-Hypothesis v1` |
 
 ---
 
-### Technical Stack
+### Technical Focus
 
-- **Engineering:** Python 3.12 (`uv`, Pydantic v2, FastAPI), `mypy --strict`, `ruff`, `pytest`, `hypothesis`
-- **Telemetry & Data:** OCSF 1.10.0, Windows Security & Sysmon, SQLite, ClickHouse, Neo4j, PostgreSQL
-- **Observability & Supply Chain:** OpenTelemetry, Docker Compose, GitHub Actions, CycloneDX SBOM, `pip-audit`
+- **Research:** Adversary Tradecraft, Evasion Analysis, Counter-Hypothesis Validation
+- **Telemetry:** Windows Security & Sysmon, OCSF 1.10.0, Privacy-Preserving Pipelines
+- **Systems:** Autonomous Threat Hunting, Evidence Graphs, Bounded Read-Only Query Engines
+- **Language:** Python 3.12
 
 ---
 
-### Documentation & Architecture
+### References
 
-- **Repository:** https://github.com/hawk0x1337/HumoHunt
-- **References:** [SPEC.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SPEC.md) · [Threat Model](https://github.com/hawk0x1337/HumoHunt/blob/main/docs/threat-model.md) · [SECURITY.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SECURITY.md) · [ROADMAP.md](https://github.com/hawk0x1337/HumoHunt/blob/main/ROADMAP.md)
+- **Primary Repository:** [hawk0x1337/HumoHunt](https://github.com/hawk0x1337/HumoHunt)
+- **Technical & Security Docs:** [SPEC.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SPEC.md) · [Threat Model](https://github.com/hawk0x1337/HumoHunt/blob/main/docs/threat-model.md) · [SECURITY.md](https://github.com/hawk0x1337/HumoHunt/blob/main/SECURITY.md) · [ROADMAP.md](https://github.com/hawk0x1337/HumoHunt/blob/main/ROADMAP.md)
